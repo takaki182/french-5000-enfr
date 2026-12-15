@@ -1,0 +1,16 @@
+{
+  "name": "🇫🇷 EN→FR 5000",
+  "short_name": "🇫🇷 EN→FR 5000",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#eff6ff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
